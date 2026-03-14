@@ -41,9 +41,11 @@ router.post("/", async (req, res) => {
         message: "A user by the same email already exists. Login instead",
       });
   }
+  
   try {
     const hashedPass = await bcrypt.hash(pass, 10);
     const user = new User({ uname, email, hashedPass, phone, emp, git, quote });
+
     const saved = await user.save();
 
     const token = jwt.sign(
@@ -54,8 +56,7 @@ router.post("/", async (req, res) => {
       process.env.JWT_SECRET,
       { expiresIn: "2h" }
     );
-    res
-      .status(201)
+    res.status(201)
       .json({ message: "User added sucessfully", token: token, user: saved });
   } catch (err) {
     console.error(err.message);

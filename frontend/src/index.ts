@@ -22,6 +22,10 @@ export async function addUser(
   git: string,
   quote: string
 ) {
+
+  const loaderEl = document.getElementById('loader');
+  loaderEl?.classList.remove('hidden');
+
   try {
     const res = await fetch(`${import.meta.env.VITE_APP_URL}/api/users`, {
       method: "POST",
@@ -46,6 +50,8 @@ export async function addUser(
   } catch (err: any) {
     console.error(err.message);
     throw err;
+  } finally {
+    loaderEl?.classList.add('hidden');
   }
 }
 

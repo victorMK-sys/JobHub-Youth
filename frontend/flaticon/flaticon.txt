@@ -4,3 +4,5 @@ accept:<a href="https://www.flaticon.com/free-icons/tick" title="tick icons">Tic
 home:<a href="https://www.flaticon.com/free-icons/home-button" title="home button icons">Home button icons created by Freepik - Flaticon</a>
 briefcase:<a href="https://www.flaticon.com/free-icons/briefcase" title="briefcase icons">Briefcase icons created by Freepik - Flaticon</a>
 settings:<a href="https://www.flaticon.com/free-icons/settings" title="settings icons">Settings icons created by Freepik - Flaticon</a>
+show:<a href="https://www.flaticon.com/free-icons/password" title="password icons">Password icons created by th studio - Flaticon</a>
+hide:<a href="https://www.flaticon.com/free-icons/password" title="password icons">Password icons created by th studio - Flaticon</a>

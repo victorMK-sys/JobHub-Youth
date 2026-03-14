@@ -13,7 +13,7 @@ import Footer from "./components/Footer";
 
 function App() {
   return (
-    <>
+    <div className="relative min-h-screen">
       {window.location.pathname === "/dashboard" ? null : <Navbar />}
       <div className="p-6">
         <Routes>
@@ -32,7 +32,7 @@ function App() {
         </Routes>
       </div>
       <Footer />
-    </>
+    </div>
   );
 }
 

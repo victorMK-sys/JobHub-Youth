@@ -4,8 +4,8 @@ const cors = require('cors')
 const { verifyToken } = require('./middleware/auth')
 require('dotenv').config()
 
-const PORT = process.env.PORT || 5500
-const HOST = process.env.HOST
+const PORT = process.env.PORT
+const HOST = process.env.HOST || "0.0.0.0"
 const app = express()
 
 connectDB()
@@ -24,4 +24,4 @@ app.use('/api/jobs', require('./routes/jobRoutes'))
 app.use('/api/users', require('./routes/userRoutes'))
 app.use('/api/auth', require('./routes/authRoutes'))
 
-app.listen(PORT, "0.0.0.0", () => console.log(`Server running`))
+app.listen(PORT, HOST, () => console.log(`Server running on http://${HOST}:${PORT}`))

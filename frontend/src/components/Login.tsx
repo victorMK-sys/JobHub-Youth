@@ -1,6 +1,7 @@
 import { Link } from "react-router-dom"
 import { authUser } from "../index"
 import { useState } from "react"
+import Styles from "../styles/Signup.module.css"
 
 function Login() {
   const [uname, setUname] = useState("")
@@ -30,6 +31,9 @@ function Login() {
       </form>
       <div className='my-10'>
         <p>Don't have an account? <Link to="/signup" className='text-blue-500 underline'>SignUp</Link></p>
+      </div>
+      <div className='w-full flex justify-center hidden' id='loader'>
+        <div className={Styles.loader}></div>
       </div>
     </div>
   )

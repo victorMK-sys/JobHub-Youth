@@ -1,5 +1,3 @@
-// const dashboardDisplay = document.getElementById("dashboardDisplay")
-
 const container = "flex items-center w-full py-2 pl-3 cursor-pointer hover:bg-gray-300 rounded";
 const imgStyles = "inline-block w-4 h-4 mr-4";
 
